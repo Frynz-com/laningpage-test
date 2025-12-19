@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRYNZ - Investieren Sie in die Zukunft sozialer Begegnungen</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="FRYNZ verbindet Menschen mit gleicher Stimmung zur richtigen Zeit. 40.000+ Downloads, Microsoft-Partnership in Verhandlung. Seed-Runde jetzt offen ab €3.000.">
+    <meta name="keywords" content="FRYNZ Investment, Social Discovery, Bubble Technologie, Startup Investment, Seed Funding Deutschland">
+    
+    <!-- Open Graph für Social Media -->
+    <meta property="og:title" content="FRYNZ - Die Zukunft sozialer Begegnungen">
+    <meta property="og:description" content="40.000 Downloads ohne Marketing. Microsoft-Partnership in Verhandlung. Jetzt investieren ab €3.000.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://frynz.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔮%3C/text%3E%3C/svg%3E">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <div class="grain-overlay"></div>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">FRYNZ</div>
+            <button class="nav-cta" onclick="scrollToForm()">Investorengespräch</button>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                SEED-RUNDE AKTIV
+            </div>
+            
+            <h1>
+                Die App, die <span class="gradient-text">Menschen</span><br>
+                zur richtigen Zeit <span class="gradient-text">verbindet</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                FRYNZ erkennt automatisch, wenn Personen mit passender Energie in deiner Nähe sind.<br>
+                Die App poppt auf – genau im richtigen Moment.
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="40000">0</div>
+                    <div class="stat-label">Downloads organisch</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="13000">0</div>
+                    <div class="stat-label">Aktive Nutzer</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1000000">0</div>
+                    <div class="stat-label">Interaktionen</div>
+                </div>
+            </div>
+            
+            <div class="hero-cta">
+                <button class="btn-primary" onclick="scrollToForm()">
+                    <span>Jetzt Investorengespräch vereinbaren</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="btn-secondary" onclick="document.getElementById('how-it-works').scrollIntoView({behavior: 'smooth'})">
+                    Mehr erfahren
+                </button>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+    
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">🏆</div>
+                    <div class="trust-text">
+                        <strong>Unternehmen der Zukunft</strong>
+                        <span>Ausgezeichnet</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">💰</div>
+                    <div class="trust-text">
+                        <strong>€175.000 Fördergelder</strong>
+                        <span>Gesichert</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🤝</div>
+                    <div class="trust-text">
+                        <strong>Microsoft Partnership</strong>
+                        <span>In Verhandlung</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">☁️</div>
+                    <div class="trust-text">
+                        <strong>Google Cloud Partner</strong>
+                        <span>Startup Programm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Revolutionäre Bubble-Technologie</h2>
+                <p class="section-subtitle">Menschen mit gleicher Stimmung, verbunden im perfekten Moment</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3>Automatische Nähe-Erkennung</h3>
+                    <p>Bubble-Technologie aktiviert sich in Echtzeit, wenn kompatible Personen in der Nähe sind</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎭</div>
+                    <h3>Stimmungs-Matching</h3>
+                    <p>Intelligente Algorithmen verbinden Menschen mit gleicher Energie und Intention</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Pop-up Moment</h3>
+                    <p>Wenn jemand Passendes in der Nähe ist, wirst du benachrichtigt – ohne aktives Suchen</p>
+                </div>
+                
+                <div class="feature-card feature-card-highlight">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Vertrauliche Details nach NDA</h3>
+                    <p>Technologie-Tiefe, Screenshots und strategische Roadmap teilen wir ausschließlich im Investorengespräch</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Investment Opportunity -->
+    <section class="opportunity-section">
+        <div class="container">
+            <div class="opportunity-grid">
+                <div class="opportunity-content">
+                    <div class="section-badge">INVESTMENT OPPORTUNITY</div>
+                    <h2>Warum jetzt der perfekte Zeitpunkt ist</h2>
+                    
+                    <div class="opportunity-points">
+                        <div class="opp-point">
+                            <div class="opp-check">✓</div>
+                            <div>
+                                <strong>Proven Traction ohne Marketing-Budget</strong>
+                                <p>40.000 Downloads beweisen: Product-Market-Fit ist da</p>
+                            </div>
+                        </div>
+                        
+                        <div class="opp-point">
+                            <div class="opp-check">✓</div>
+                            <div>
+                                <strong>Strategic Partnerships in Pipeline</strong>
+                                <p>Microsoft LinkedIn & Office 365 Integration in Verhandlung</p>
+                            </div>
+                        </div>
+                        
+                        <div class="opp-point">
+                            <div class="opp-check">✓</div>
+                            <div>
+                                <strong>Validiert durch Smart Money</strong>
+                                <p>€175.000 Fördergelder, Google Cloud Partner, Stadt Stuttgart Gespräche</p>
+                            </div>
+                        </div>
+                        
+                        <div class="opp-point">
+                            <div class="opp-check">✓</div>
+                            <div>
+                                <strong>Einmaliges Konzept</strong>
+                                <p>Bubble-Technologie in dieser Form gibt es nur bei FRYNZ</p>
+                            </div>
+                        </div>
+                        
+                        <div class="opp-point highlight-point">
+                            <div class="opp-check">💎</div>
+                            <div>
+                                <strong>Pre-Revenue Investment mit Post-Partnership Potential</strong>
+                                <p>Aktuelle Seed-Bewertung – Bei Microsoft-Deal sehen Vergleichswerte €40-60 Mio.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="opportunity-visual">
+                    <div class="stat-card">
+                        <div class="stat-card-label">Minimale Beteiligung</div>
+                        <div class="stat-card-value">€3.000</div>
+                        <div class="stat-card-sub">Seed-Runde Investment</div>
+                    </div>
+                    
+                    <div class="stat-card stat-card-accent">
+                        <div class="stat-card-label">Projected Valuation</div>
+                        <div class="stat-card-value">€40-60M</div>
+                        <div class="stat-card-sub">Bei erfolgreicher Microsoft-Integration</div>
+                    </div>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot active"></div>
+                            <div class="timeline-content">
+                                <strong>Jetzt</strong>
+                                <span>Seed-Runde aktiv</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <strong>Q1 2025</strong>
+                                <span>Marketing-Launch</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <strong>Q2 2025</strong>
+                                <span>Strategic Partnerships</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Traction Section -->
+    <section class="traction-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Erfolgreiche Beta-Phase</h2>
+                <p class="section-subtitle">Von 0 auf 40.000 Downloads – komplett organisch</p>
+            </div>
+            
+            <div class="traction-grid">
+                <div class="traction-card">
+                    <div class="traction-number">€0</div>
+                    <div class="traction-label">Marketing-Budget ausgegeben</div>
+                    <div class="traction-desc">Virales Wachstum durch Product-Market-Fit</div>
+                </div>
+                
+                <div class="traction-card">
+                    <div class="traction-number">1M+</div>
+                    <div class="traction-label">Interaktionen generiert</div>
+                    <div class="traction-desc">Echte Begegnungen im echten Leben</div>
+                </div>
+                
+                <div class="traction-card">
+                    <div class="traction-number">13K</div>
+                    <div class="traction-label">Aktive monatliche Nutzer</div>
+                    <div class="traction-desc">Starke Retention und Engagement</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Investment Form Section -->
+    <section id="investment-form" class="form-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-header">
+                    <div class="section-badge">VERTRAULICH</div>
+                    <h2>Investorengespräch vereinbaren</h2>
+                    <p>Erhalten Sie Zugang zu vollständigem Pitch Deck, Finanzdaten und technischen Details nach NDA-Unterzeichnung</p>
+                </div>
+                
+                <form id="investorForm" class="investor-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Vorname *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Nachname *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-Mail-Adresse *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Telefonnummer (optional)</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="investment">Geplanter Investitionsbetrag *</label>
+                        <select id="investment" name="investment" required>
+                            <option value="">Bitte auswählen</option>
+                            <option value="3k-10k">€3.000 - €10.000</option>
+                            <option value="10k-25k">€10.000 - €25.000</option>
+                            <option value="25k-50k">€25.000 - €50.000</option>
+                            <option value="50k-100k">€50.000 - €100.000</option>
+                            <option value="100k+">€100.000+</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Nachricht (optional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Teilen Sie uns mit, warum Sie an FRYNZ interessiert sind..."></textarea>
+                    </div>
+                    
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="nda" name="nda" required>
+                        <label for="nda">Ich bin bereit, eine NDA zu unterzeichnen, um Zugang zu vertraulichen Informationen zu erhalten *</label>
+                    </div>
+                    
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <label for="privacy">Ich stimme der Datenschutzerklärung zu und bin mit der Kontaktaufnahme einverstanden *</label>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <span>Gespräch vereinbaren</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    
+                    <div class="form-note">
+                        * Pflichtfelder. Wir melden uns innerhalb von 24 Stunden bei Ihnen.
+                    </div>
+                </form>
+                
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-icon">✓</div>
+                    <h3>Vielen Dank für Ihr Interesse!</h3>
+                    <p>Wir haben Ihre Anfrage erhalten und werden uns innerhalb von 24 Stunden bei Ihnen melden.</p>
+                    <p>Sie erhalten in Kürze eine Bestätigungs-E-Mail mit weiteren Informationen und der NDA zur Unterzeichnung.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">FRYNZ</div>
+                    <p>Die Zukunft sozialer Begegnungen</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Unternehmen</h4>
+                        <a href="#how-it-works">Technologie</a>
+                        <a href="#investment-form">Investieren</a>
+                        <a href="/cdn-cgi/l/email-protection#caa3a4bcafb9be8aacb8b3a4b0e4a9a5a7">Kontakt</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="#impressum">Impressum</a>
+                        <a href="#datenschutz">Datenschutz</a>
+                        <a href="#disclaimer">Disclaimer</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Kontakt</h4>
+                        <a href="/cdn-cgi/l/email-protection#6c05021a091f182c0a1e150216420f0301"><span class="__cf_email__" data-cfemail="1f7671697a6c6b5f796d667165317c7072">[email&#160;protected]</span></a>
+                        <a href="#">Stuttgart, Deutschland</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="disclaimer-text">
+                    Disclaimer: Investitionen in Startups bergen erhebliche Risiken einschließlich des vollständigen Verlusts des eingesetzten Kapitals. 
+                    Die dargestellten Projektionen und Bewertungen basieren auf Annahmen und stellen keine Garantie für zukünftige Ergebnisse dar. 
+                    Alle Informationen dienen ausschließlich zu Informationszwecken und stellen kein Angebot zum Kauf von Wertpapieren dar.
+                </p>
+                <p>&copy; 2024 
